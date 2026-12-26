@@ -1,0 +1,3 @@
+s=open('/home/claude/mse/run/mktok.py').read(); a=s.index('C=['); b=s.index('\n',a); c=s.index('COL='); d=s.index('\n',c)
+s=s[:a]+"C=[('B','Skeleton','','Token Creature','common','','1/1'),('B','Pulsating Heart','','Token Creature','common','Pulsating Heart cannot block.\\nKing Edward cannot be destroyed as long as you control Pulsating Heart.','0/2'),('R','Armored Jinn','','Token Creature','common','Counts as a Jinn','1/1')]\nCOL={'Skeleton':'black','Pulsating Heart':'black','Armored Jinn':'red'}"+s[d:]
+exec(s.replace("King's Field","Dark Beginnings").replace('set code: KFS','set code: DBG').replace('kfstok.mse-set','dbgtok.mse-set').replace('/home/claude/kfs/art/','/home/claude/dbg/art/'))

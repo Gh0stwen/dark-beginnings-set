@@ -1,0 +1,802 @@
+[
+ {
+  "name": "Human World",
+  "cost": "1W",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "If a creature would be put into the graveyard from play, exile it instead and its controller gains 1 life.\nWhen Human World leaves play, each player puts two Skeleton tokens into play. Treat these tokens as 1/1 black creatures.",
+  "pt": ""
+ },
+ {
+  "name": "Earth World",
+  "cost": "2G",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "Whenever a creature with power 4 or greater attacks, Earth World deals 1 damage to each other creature without flying.\nWhen Earth World leaves play, bury target artifact.",
+  "pt": ""
+ },
+ {
+  "name": "Fire World",
+  "cost": "2R",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "At the end of each player's turn, if that player did not attack with a creature that turn, Fire World deals 2 damage to him or her.\nWhen Fire World leaves play, it deals 3 damage to target creature.",
+  "pt": ""
+ },
+ {
+  "name": "Water World",
+  "cost": "2U",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "Unless its controller pays {1}, a creature without flying cannot attack.\nWhen Water World leaves play, return up to two target creatures to their owners' hands.",
+  "pt": ""
+ },
+ {
+  "name": "Illusion World",
+  "cost": "3U",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "Whenever a creature becomes the target of a spell or ability, return that creature to its owner's hand.\nWhen Illusion World leaves play, choose target creature. Put a token into play and treat it as an exact copy of that creature.",
+  "pt": ""
+ },
+ {
+  "name": "Beast World",
+  "cost": "3G",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "Whenever a creature attacks, it gets +1/+1 until end of turn for each other attacking creature that shares a creature type with it.\nWhen Beast World leaves play, look at the top five cards of your library. You may put a creature card from among them into your hand. Put the rest on the bottom of your library in any order.",
+  "pt": ""
+ },
+ {
+  "name": "Death World",
+  "cost": "4B",
+  "type": "Enchant World",
+  "rarity": "rare",
+  "text": "During each player's upkeep, that player chooses one: sacrifice a creature, or lose 2 life.\nWhen Death World leaves play, put target creature card from any graveyard into play under your control.",
+  "pt": ""
+ },
+ {
+  "name": "The Void",
+  "cost": "5",
+  "type": "Enchant World",
+  "rarity": "mythic rare",
+  "text": "If a card would be put into a graveyard, exile it instead.\nWhenever a Wastes is tapped for mana, it produces one additional colorless mana.",
+  "pt": ""
+ },
+ {
+  "name": "Ruus Hardy",
+  "cost": "RWB",
+  "type": "Summon Human Legend",
+  "rarity": "mythic rare",
+  "text": "Whenever a creature damaged by Ruus Hardy this turn is put into the graveyard, put a +1/+1 counter on Ruus Hardy.\n{T}: Remove a Worn counter from target artifact.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Shadow Tiger",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Target creature gets +4/+0 until end of turn. Put a Worn counter on Shadow Tiger. Use this ability only if there are fewer than three Worn counters on Shadow Tiger.",
+  "pt": ""
+ },
+ {
+  "name": "Smithy Shop",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}, Pay 2 life: Remove a Worn counter from target artifact.",
+  "pt": ""
+ },
+ {
+  "name": "Dorado's Ashes",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}, Sacrifice Dorado's Ashes: Remove all Worn counters from artifacts you control. Draw a card.",
+  "pt": ""
+ },
+ {
+  "name": "Acid Slime",
+  "cost": "1G",
+  "type": "Summon Slime",
+  "rarity": "common",
+  "text": "Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.",
+  "pt": "2/1"
+ },
+ {
+  "name": "Fall of Eclipse",
+  "cost": "2B",
+  "type": "Ancient Sorcery",
+  "rarity": "common",
+  "text": "Target basic land permanently becomes Wastes. That land's controller loses 2 life.\nDraw a card.",
+  "pt": ""
+ },
+ {
+  "name": "Suicidal Possession",
+  "cost": "BB",
+  "type": "Ancient Instant",
+  "rarity": "uncommon",
+  "text": "As an additional cost to play Suicidal Possession, choose a basic land you control other than Wastes. That land permanently becomes Wastes.\nBury target creature.",
+  "pt": ""
+ },
+ {
+  "name": "King Edward",
+  "cost": "2WB",
+  "type": "Summon Skeleton King Legend",
+  "rarity": "rare",
+  "text": "When King Edward comes into play, put a Pulsating Heart token into play. Treat this token as a 0/2 black creature that cannot block.\nAs long as you control Pulsating Heart, King Edward cannot be destroyed.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Void Headstone",
+  "cost": "2",
+  "type": "Ancient Artifact",
+  "rarity": "uncommon",
+  "text": "{3}, {T}, Sacrifice Void Headstone: Search your library for an Enchant World card and put it into play. Reshuffle your library afterwards.",
+  "pt": ""
+ },
+ {
+  "name": "The One-Eyed Crown",
+  "cost": "5",
+  "type": "Legendary Ancient Artifact",
+  "rarity": "mythic rare",
+  "text": "The One-Eyed Crown comes into play tapped.\n{3}, {T}, Two basic lands you control other than Wastes permanently become Wastes: Search your library for a card other than a land and put that card into your hand. Reshuffle your library afterwards.",
+  "pt": ""
+ },
+ {
+  "name": "Dybbuk",
+  "cost": "2B",
+  "type": "Summon Demon Rogue Legend",
+  "rarity": "uncommon",
+  "text": "When Dybbuk comes into play, exile another target creature until Dybbuk leaves play.\n{1}{B}: Return Dybbuk to owner's hand.\nWhen Dybbuk is put into the graveyard from play, target opponent draws a card.",
+  "pt": "2/1"
+ },
+ {
+  "name": "The Shadow Tower",
+  "cost": "",
+  "type": "Legendary Ancient Land",
+  "rarity": "mythic rare",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{5}, {T}: Exile target nonland permanent with total casting cost no greater than the number of Wastes you control.",
+  "pt": ""
+ },
+ {
+  "name": "Belial",
+  "cost": "6",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "mythic rare",
+  "text": "When Belial comes into play, a basic land each player controls other than Wastes permanently becomes Wastes. (Each player chooses his or her own.)\nBelial gets +1/+0 for each Wastes in play.\nWhenever Belial is damaged, you may search your library for a Demon card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
+  "pt": "2/6"
+ },
+ {
+  "name": "Abraxus",
+  "cost": "3R",
+  "type": "Summon Ancient Beast Legend",
+  "rarity": "rare",
+  "text": "Abraxus cannot attack.\nAs long as you control three or more mountains, Abraxus cannot be destroyed.\nDuring your upkeep, sacrifice a mountain. If you do, Abraxus deals 3 damage to target creature.",
+  "pt": "4/6"
+ },
+ {
+  "name": "Ebony Knight",
+  "cost": "2RW",
+  "type": "Summon Demon Knight Legend",
+  "rarity": "rare",
+  "text": "Can attack the turn it comes into play.\nWhenever Ebony Knight attacks, choose target creature defending player controls. Untap that creature. It blocks Ebony Knight if able, and no other creature can block Ebony Knight this turn.",
+  "pt": "4/3"
+ },
+ {
+  "name": "Master Death",
+  "cost": "2BG",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "rare",
+  "text": "Destroy any creature damaged by Master Death.\nAt the end of each player's turn, if that player did not attack with a creature that turn, put a +1/+1 counter on Master Death.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Lord Disguise",
+  "cost": "2UB",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "During your upkeep, you may choose target creature. If you do, Lord Disguise becomes an exact copy of that creature, except that it keeps this ability.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Auriel, Sealed",
+  "cost": "GU",
+  "type": "Summon Doll Legend",
+  "rarity": "rare",
+  "text": "Auriel, Sealed cannot attack.\n{2}, Sacrifice Auriel, Sealed: Distribute a number of +1/+1 counters equal to the toughness of Auriel, Sealed among any number of target creatures you control.",
+  "pt": "0/4"
+ },
+ {
+  "name": "Auriel, Unsealed",
+  "cost": "3BR",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "{T}: Auriel, Unsealed deals 2 damage to target creature or player.\nWhenever Auriel, Unsealed destroys a creature this way, put a +1/+1 counter on target creature you control.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Fat Mole",
+  "cost": "2G",
+  "type": "Summon Beast",
+  "rarity": "common",
+  "text": "During your upkeep, look at the top card of your library. You may put that card on the bottom of your library.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Fiery Bastard Sword",
+  "cost": "4",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Target creature gets +2/+0 until end of turn. Fiery Bastard Sword deals 2 damage to another target creature or player. Put a Worn counter on Fiery Bastard Sword. Use this ability only if there are fewer than three Worn counters on Fiery Bastard Sword.",
+  "pt": ""
+ },
+ {
+  "name": "Apollos",
+  "cost": "2GW",
+  "type": "Summon Demon Knight Legend",
+  "rarity": "rare",
+  "text": "Attacking does not cause Apollos to tap.\n{T}: Apollos deals 1 damage to each creature.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Magi Magus",
+  "cost": "2UU",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "rare",
+  "text": "{1}{U}: Magi Magus phases out. (It phases in during your next untap phase.)\nWhenever Magi Magus phases in, tap target creature an opponent controls. That creature does not untap during its controller's next untap phase.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Hallow Mage",
+  "cost": "3BB",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "rare",
+  "text": "Flying\nAll instants, interrupts, and sorceries cost an additional {2} to play.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Balron",
+  "cost": "4BB",
+  "type": "Summon Demon Knight Legend",
+  "rarity": "rare",
+  "text": "If Balron would be destroyed, instead remove all damage from it, and it permanently loses this ability, becomes a 4/3 creature, and gains first strike.",
+  "pt": "6/6"
+ },
+ {
+  "name": "Lord Fester",
+  "cost": "1UR",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "{T}: Flip a coin; target opponent calls heads or tails while the coin is in the air. If the flip ends up in your favor, Lord Fester deals 3 damage to target creature or player. Otherwise, Lord Fester deals 3 damage to you.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Nyet",
+  "cost": "2WU",
+  "type": "Summon Ancient Demon Legend",
+  "rarity": "rare",
+  "text": "{2}, {T}: Each player draws a card. Then look at target opponent's hand and choose a card from it. That player puts that card on the bottom of his or her library.",
+  "pt": "1/4"
+ },
+ {
+  "name": "Akryal",
+  "cost": "1GU",
+  "type": "Summon Guardian Legend",
+  "rarity": "rare",
+  "text": "{T}: Target Wastes permanently becomes a basic land type of your choice.\n{2}, {T}: Gain 3 life.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Duhrin",
+  "cost": "2R",
+  "type": "Summon Dwarf Legend",
+  "rarity": "uncommon",
+  "text": "When Duhrin comes into play, choose target creature. As long as you control Duhrin, that creature loses all abilities and cannot attack or block.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Lizard Servant",
+  "cost": "1G",
+  "type": "Summon Lizard",
+  "rarity": "uncommon",
+  "text": "At the end of your turn, if you did not attack with a creature that turn, you may sacrifice Lizard Servant. If you do, search your library for an artifact card with total casting cost no greater than 3 and put it into play. Reshuffle your library afterwards.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Shadow Wolf",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Target creature gets +2/+0 and cannot be blocked this turn. Put a Worn counter on Shadow Wolf. Use this ability only if there are fewer than three Worn counters on Shadow Wolf.",
+  "pt": ""
+ },
+ {
+  "name": "Clay Servant",
+  "cost": "3W",
+  "type": "Summon Ancient Giant",
+  "rarity": "uncommon",
+  "text": "Clay Servant cannot attack.\nClay Servant can block any number of creatures.\nWhenever Clay Servant blocks a creature, Clay Servant deals 2 damage to that creature.",
+  "pt": "0/6"
+ },
+ {
+  "name": "Maristella",
+  "cost": "2U",
+  "type": "Summon Ancient Spirit",
+  "rarity": "uncommon",
+  "text": "Flying\nWhenever Maristella damages a player, creatures that player controls do not untap during his or her next untap phase.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Apocrypha",
+  "cost": "2UU",
+  "type": "Summon Ancient Demon",
+  "rarity": "uncommon",
+  "text": "{2}, {T}: Choose target instant, interrupt, or sorcery card in any graveyard. You may play that card this turn as though it were in your hand, using mana of any color to pay its cost. If that card would be put into a graveyard this turn, exile it instead.",
+  "pt": "1/4"
+ },
+ {
+  "name": "Casket",
+  "cost": "2B",
+  "type": "Summon Undead",
+  "rarity": "uncommon",
+  "text": "Phasing (This phases in or out before you untap during each of your untap phases. While it's phased out, it's treated as though it doesn't exist.)\nCasket cannot attack.\nDuring each opponent's upkeep, that player loses 2 life and you gain 2 life.",
+  "pt": "0/5"
+ },
+ {
+  "name": "Parasite",
+  "cost": "3B",
+  "type": "Summon Plant",
+  "rarity": "common",
+  "text": "Whenever a creature is put into your graveyard from play, you may pay {B}. If you do, put Parasite from your hand into play.",
+  "pt": "4/2"
+ },
+ {
+  "name": "Demon Bat",
+  "cost": "2B",
+  "type": "Summon Demon",
+  "rarity": "common",
+  "text": "Flying\n{B}, {T}: Target creature without flying gets -1/-1 until end of turn.",
+  "pt": "1/2"
+ },
+ {
+  "name": "Cerberus",
+  "cost": "3RR",
+  "type": "Summon Beast",
+  "rarity": "uncommon",
+  "text": "Whenever Cerberus attacks, it deals 1 damage to each of up to three target creatures. Those creatures cannot block this turn.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Iron Crusher",
+  "cost": "4R",
+  "type": "Summon Golem",
+  "rarity": "common",
+  "text": "{1}{R}: Iron Crusher deals 2 damage to target creature or player and permanently gets -2/-0. Use this ability only if Iron Crusher's power is 2 or greater.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Night Howler",
+  "cost": "2G",
+  "type": "Summon Beast",
+  "rarity": "common",
+  "text": "Night Howler gets +1/+1 as long as you control another Beast.\nWhenever Night Howler damages a player, that player loses 2 life during his or her next upkeep.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Tree Ogre",
+  "cost": "3G",
+  "type": "Summon Ancient Treefolk",
+  "rarity": "uncommon",
+  "text": "Whenever a creature comes into play under an opponent's control, Tree Ogre deals 1 damage to that creature.",
+  "pt": "3/4"
+ },
+ {
+  "name": "Hobble Worm",
+  "cost": "2GG",
+  "type": "Summon Worm",
+  "rarity": "uncommon",
+  "text": "All creatures lose flying.\nCreatures with power greater than Hobble Worm's power cannot attack.",
+  "pt": "3/5"
+ },
+ {
+  "name": "Crying Root",
+  "cost": "1G",
+  "type": "Summon Ancient Plant",
+  "rarity": "common",
+  "text": "Crying Root cannot attack.\nWhenever Crying Root is dealt combat damage, tap all other creatures. Those creatures do not untap during their controllers' next untap phase.",
+  "pt": "0/4"
+ },
+ {
+  "name": "Oxelus",
+  "cost": "1RG",
+  "type": "Summon Demon Serpent",
+  "rarity": "uncommon",
+  "text": "Oxelus cannot be blocked except by two or more creatures.\nIf Oxelus attacks and is not blocked, you may have it deal 3 damage to target creature. If you do, Oxelus deals no combat damage this turn.",
+  "pt": "3/2"
+ },
+ {
+  "name": "Ring Demon",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "When a creature attacks you, or when Ring Demon becomes the target of a spell or ability, Ring Demon permanently becomes a 4/4 artifact creature that counts as a Demon.",
+  "pt": ""
+ },
+ {
+  "name": "Pitcher of Nadya",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{2}, {T}: Target Wastes permanently becomes a basic land type of your choice.\n{T}, Sacrifice Pitcher of Nadya: Draw a card.",
+  "pt": ""
+ },
+ {
+  "name": "Cune",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{2}, {T}: Draw a card. Target opponent gains control of Cune.",
+  "pt": ""
+ },
+ {
+  "name": "Spirit Book",
+  "cost": "5",
+  "type": "Ancient Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Add two mana of any one color to your mana pool. Use this mana only to play instants, interrupts, and sorceries.",
+  "pt": ""
+ },
+ {
+  "name": "Divine Symbol",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{2}, {T}, Sacrifice Divine Symbol: Destroy target enchantment, or remove any number of counters from target artifact.",
+  "pt": ""
+ },
+ {
+  "name": "Soul Pod",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}, Sacrifice Soul Pod: Pay any amount of mana. For every two mana you pay, put a +1/+1 counter on a creature of your choice.",
+  "pt": ""
+ },
+ {
+  "name": "Sacred Feather",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}, Sacrifice Sacred Feather: Return target creature you control to its owner's hand. That creature card costs up to {2} less to play this turn.",
+  "pt": ""
+ },
+ {
+  "name": "Monk of Zepter",
+  "cost": "3WB",
+  "type": "Summon Ancient Cleric",
+  "rarity": "rare",
+  "text": "When Monk of Zepter comes into play, a basic land you control other than Wastes permanently becomes Wastes. If a land does so, search your library for an Ancient card and a creature card, reveal them to all players, and put them into your hand. Reshuffle your library afterwards.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Earth Knight",
+  "cost": "2W",
+  "type": "Summon Knight",
+  "rarity": "common",
+  "text": "First strike\nIf damage would be dealt to a Legend you control, you may have that damage dealt to Earth Knight instead.",
+  "pt": "2/4"
+ },
+ {
+  "name": "Armored Warrior",
+  "cost": "4W",
+  "type": "Summon Giant Knight",
+  "rarity": "common",
+  "text": "Any damage dealt to Armored Warrior is reduced by 1.\nArmored Warrior cannot be exiled or returned to a player's hand, and only you can control it.",
+  "pt": "4/4"
+ },
+ {
+  "name": "Gorthaur",
+  "cost": "2U",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "As long as you control no other creatures, Gorthaur cannot be blocked or be the target of spells or abilities your opponents control.\n{1}{U}, {T}: Tap target artifact. It does not untap during its controller's next untap phase.",
+  "pt": "2/3"
+ },
+ {
+  "name": "Panak",
+  "cost": "3U",
+  "type": "Summon Demon Wizard Legend",
+  "rarity": "uncommon",
+  "text": "You may play Panak any time you could play an instant.\nWhen Panak comes into play, your opponents cannot play instants, interrupts, or sorceries until end of turn.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Water Knight",
+  "cost": "2U",
+  "type": "Summon Knight",
+  "rarity": "common",
+  "text": "You may play Water Knight any time you could play an instant.\nWhen Water Knight comes into play, target creature deals no combat damage this turn.\n{1}{U}: Return Water Knight to owner's hand.",
+  "pt": "2/2"
+ },
+ {
+  "name": "Willowess",
+  "cost": "2BB",
+  "type": "Summon Demon Legend",
+  "rarity": "rare",
+  "text": "Willowess cannot attack.\n{1}{B}, {T}: Target player chooses and discards a card. If that card is not a land, add {B}{B} to your mana pool. Use this ability only when you could play a sorcery.",
+  "pt": "0/4"
+ },
+ {
+  "name": "Dwarfling",
+  "cost": "1R",
+  "type": "Summon Dwarf",
+  "rarity": "common",
+  "text": "Dwarfling cannot attack.\nWhen Dwarfling comes into play, look at the top four cards of your library. You may put a land or artifact card from among them into your hand. Put the rest on the bottom of your library in any order.",
+  "pt": "1/1"
+ },
+ {
+  "name": "Berzerker",
+  "cost": "2R",
+  "type": "Summon Golem",
+  "rarity": "common",
+  "text": "Can attack the turn it comes into play.\nBerzerker attacks each turn if able.\nWhen Berzerker is put into the graveyard from play, it deals 1 damage to each creature without flying.",
+  "pt": "4/1"
+ },
+ {
+  "name": "Jinn Lord",
+  "cost": "3RR",
+  "type": "Summon Jinn",
+  "rarity": "rare",
+  "text": "When Jinn Lord comes into play, put two Armored Jinn tokens into play. Treat these tokens as 1/1 red creatures that count as Jinn.\n{R}, Sacrifice a Jinn: Jinn Lord deals 2 damage to target creature or player.",
+  "pt": "3/4"
+ },
+ {
+  "name": "Fire Jinn",
+  "cost": "1R",
+  "type": "Summon Jinn",
+  "rarity": "common",
+  "text": "If a red source would deal damage to Fire Jinn, instead put that many +1/+1 counters on Fire Jinn.\n{R}, {T}: Fire Jinn deals 1 damage to target creature.",
+  "pt": "2/1"
+ },
+ {
+  "name": "Cursed Demon",
+  "cost": "2GG",
+  "type": "Summon Demon Beast",
+  "rarity": "uncommon",
+  "text": "Whenever Cursed Demon damages a player, target basic land that player controls permanently becomes Wastes.\nWhen Cursed Demon is put into the graveyard from play, target Wastes permanently becomes a basic land type of your choice.",
+  "pt": "4/3"
+ },
+ {
+  "name": "Gorgoral",
+  "cost": "4",
+  "type": "Summon Demon",
+  "rarity": "uncommon",
+  "text": "Gorgoral cannot attack.\nDuring your upkeep, if no creature has attacked you since your last upkeep, draw a card.",
+  "pt": "0/4"
+ },
+ {
+  "name": "Cune Shop",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "When Cune Shop comes into play, you may search your library for a card named Cune and put it into your hand. If you do, reshuffle your library afterwards.\n{2}, {T}, Sacrifice an artifact: Draw a card. If that artifact was a Cune, draw two cards instead.",
+  "pt": ""
+ },
+ {
+  "name": "Silent Sword",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Target creature gets +3/+0 until end of turn. Whenever it deals damage this turn, you gain that much life. You cannot play spells this turn. Put a Worn counter on Silent Sword. Use this ability only if there are fewer than three Worn counters on Silent Sword.",
+  "pt": ""
+ },
+ {
+  "name": "Quilted Armor",
+  "cost": "1",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{T}: Prevent the next 2 damage that would be dealt to target creature this turn. Put a Worn counter on Quilted Armor. Use this ability only if there are fewer than two Worn counters on Quilted Armor.",
+  "pt": ""
+ },
+ {
+  "name": "Warrior Bow",
+  "cost": "3",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}: Warrior Bow deals 1 damage to target creature. If that creature has flying, Warrior Bow deals 3 damage to it instead. Put a Worn counter on Warrior Bow. Use this ability only if there are fewer than three Worn counters on Warrior Bow.",
+  "pt": ""
+ },
+ {
+  "name": "Caustic Ring",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "common",
+  "text": "{1}, {T}: Put a Worn counter on target artifact. If there are three or more Worn counters on it, bury it. Put a Worn counter on Caustic Ring. Use this ability only if there are fewer than three Worn counters on Caustic Ring.",
+  "pt": ""
+ },
+ {
+  "name": "Mystic Great Helm",
+  "cost": "2",
+  "type": "Artifact",
+  "rarity": "uncommon",
+  "text": "{T}: Target creature cannot be the target of spells or abilities this turn. Put a Worn counter on Mystic Great Helm. Use this ability only if there are fewer than three Worn counters on Mystic Great Helm.",
+  "pt": ""
+ },
+ {
+  "name": "Impure Pool",
+  "cost": "",
+  "type": "Land",
+  "rarity": "common",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{T}, Put a Worn counter on an artifact you control: Add one mana of any color to your mana pool. If there are three or more Worn counters on that artifact, bury it.",
+  "pt": ""
+ },
+ {
+  "name": "Judgement",
+  "cost": "2W",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Choose up to two target attacking or blocking creatures. Judgement deals 4 damage to each Skeleton or Demon chosen this way and 2 damage to each other creature chosen this way.",
+  "pt": ""
+ },
+ {
+  "name": "Storming Ray",
+  "cost": "2WW",
+  "type": "Instant",
+  "rarity": "uncommon",
+  "text": "Storming Ray deals 2 damage to each attacking creature. You may also destroy target enchantment.",
+  "pt": ""
+ },
+ {
+  "name": "Buried Townsfolk",
+  "cost": "3W",
+  "type": "Sorcery",
+  "rarity": "common",
+  "text": "Return up to two target creature cards from your graveyard to your hand. You gain 2 life for each card returned this way.",
+  "pt": ""
+ },
+ {
+  "name": "Sealed Sword Stone",
+  "cost": "2W",
+  "type": "Enchantment",
+  "rarity": "common",
+  "text": "When Sealed Sword Stone comes into play, exile target artifact or enchantment until Sealed Sword Stone leaves play.",
+  "pt": ""
+ },
+ {
+  "name": "Master Knight",
+  "cost": "3W",
+  "type": "Summon Knight",
+  "rarity": "uncommon",
+  "text": "When Master Knight is put into the graveyard from play, you may search your library for a Knight card, reveal that card to all players, and put it into your hand. If you do, reshuffle your library afterwards.",
+  "pt": "3/3"
+ },
+ {
+  "name": "Amon",
+  "cost": "2W",
+  "type": "Summon Demon Cleric",
+  "rarity": "uncommon",
+  "text": "{2}, {T}: Put target artifact or enchantment card from your graveyard on top of your library.\nCards in your graveyard cannot be the target of spells or abilities your opponents control.",
+  "pt": "1/3"
+ },
+ {
+  "name": "Frozen Hornet",
+  "cost": "2U",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Tap up to four target creatures. If you choose only one, it does not untap during its controller's next untap phase.",
+  "pt": ""
+ },
+ {
+  "name": "Sealed Magic",
+  "cost": "1UU",
+  "type": "Interrupt",
+  "rarity": "common",
+  "text": "Counter target instant, interrupt, or sorcery spell. That spell's caster cannot play instants, interrupts, or sorceries for the rest of the turn.",
+  "pt": ""
+ },
+ {
+  "name": "Kabasaur",
+  "cost": "3U",
+  "type": "Summon Beast",
+  "rarity": "common",
+  "text": "Kabasaur comes into play tapped.\nIf Kabasaur attacked during your last turn, it does not untap during your untap phase.",
+  "pt": "5/5"
+ },
+ {
+  "name": "Dark Spirits",
+  "cost": "3U",
+  "type": "Summon Spirit",
+  "rarity": "uncommon",
+  "text": "Flying\n{1}, {T}: Choose one: target creature gets -2/-0 until end of turn; or tap target land; or target player loses 1 life.",
+  "pt": "1/4"
+ },
+ {
+  "name": "Quartet Slayer",
+  "cost": "2B",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Target tapped creature gets -4/-4 until end of turn.",
+  "pt": ""
+ },
+ {
+  "name": "Queen Eyes",
+  "cost": "1B",
+  "type": "Instant",
+  "rarity": "common",
+  "text": "Up to two target creatures each get -1/-1 until end of turn. Each player who controls one of those creatures loses 2 life during his or her next upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "One Night of Ruin",
+  "cost": "3BB",
+  "type": "Ancient Sorcery",
+  "rarity": "rare",
+  "text": "Bury all creatures. Then a basic land each player controls other than Wastes permanently becomes Wastes. (Each player chooses his or her own.)",
+  "pt": ""
+ },
+ {
+  "name": "Explosive",
+  "cost": "2R",
+  "type": "Pyromancy Instant",
+  "rarity": "common",
+  "text": "Explosive deals 3 damage to target creature and 1 damage to each other creature controlled by the same player.",
+  "pt": ""
+ },
+ {
+  "name": "Caved-In Passage",
+  "cost": "1R",
+  "type": "Sorcery",
+  "rarity": "common",
+  "text": "Up to two target creatures without flying cannot block this turn.\nDraw a card.",
+  "pt": ""
+ },
+ {
+  "name": "Corrosive Elements",
+  "cost": "2G",
+  "type": "Instant",
+  "rarity": "uncommon",
+  "text": "Bury target artifact or enchantment. Put a Worn counter on each other artifact controlled by the same player.",
+  "pt": ""
+ },
+ {
+  "name": "Dual Poison",
+  "cost": "2G",
+  "type": "Sorcery",
+  "rarity": "common",
+  "text": "Choose up to two target creatures. Dual Poison deals 1 damage to each of them now, and 2 damage to each of them during its controller's next upkeep.",
+  "pt": ""
+ },
+ {
+  "name": "King Edward's Realm",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{T}: Add {W} or {B} to your mana pool. Use this mana only to play Skeletons and Knights or their abilities.",
+  "pt": ""
+ },
+ {
+  "name": "Worship Domain",
+  "cost": "",
+  "type": "Land",
+  "rarity": "uncommon",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Target Legend you control phases out. (It phases in during your next untap phase.)",
+  "pt": ""
+ },
+ {
+  "name": "Lingering Shadow of Evil",
+  "cost": "5",
+  "type": "Summon Ancient Evil Legend",
+  "rarity": "mythic rare",
+  "text": "Lingering Shadow of Evil has power and toughness each equal to the number of Wastes in play.\nDuring your upkeep, sacrifice another permanent or bury Lingering Shadow of Evil.\n{T}: Target basic land permanently becomes Wastes.",
+  "pt": "*/*"
+ },
+ {
+  "name": "Gate of the Dead",
+  "cost": "",
+  "type": "Ancient Land",
+  "rarity": "uncommon",
+  "text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}, Sacrifice Gate of the Dead: Search your library for an Enchant World card, reveal that card to all players, and put it into your hand. Reshuffle your library afterwards.",
+  "pt": ""
+ }
+]

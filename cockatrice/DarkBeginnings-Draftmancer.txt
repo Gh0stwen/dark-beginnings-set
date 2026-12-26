@@ -1,0 +1,1732 @@
+[Settings]
+{
+ "name": "Dark Beginnings",
+ "boostersPerPlayer": 3,
+ "withReplacement": true,
+ "layouts": {
+  "Rare": {
+   "weight": 7,
+   "slots": {
+    "Common": 10,
+    "Uncommon": 3,
+    "Rare": 1
+   }
+  },
+  "Mythic": {
+   "weight": 1,
+   "slots": {
+    "Common": 10,
+    "Uncommon": 3,
+    "Mythic": 1
+   }
+  }
+ }
+}
+[CustomCards]
+[
+ {
+  "name": "Amon",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon",
+   "Cleric"
+  ],
+  "oracle_text": "{2}, {T}: Put target artifact or enchantment card from your graveyard on top of your library.\nCards in your graveyard cannot be the target of spells or abilities your opponents control.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/amon.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "1",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Armored Warrior",
+  "mana_cost": "{4}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Giant",
+   "Knight"
+  ],
+  "oracle_text": "Any damage dealt to Armored Warrior is reduced by 1.\nArmored Warrior cannot be exiled or returned to a player's hand, and only you can control it.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/armored-warrior.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "2",
+  "rarity": "common"
+ },
+ {
+  "name": "Buried Townsfolk",
+  "mana_cost": "{3}{W}",
+  "type": "Sorcery",
+  "oracle_text": "Return up to two target creature cards from your graveyard to your hand. You gain 2 life for each card returned this way.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/buried-townsfolk.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "3",
+  "rarity": "common"
+ },
+ {
+  "name": "Clay Servant",
+  "mana_cost": "{3}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Giant"
+  ],
+  "oracle_text": "Clay Servant cannot attack.\nClay Servant can block any number of creatures.\nWhenever Clay Servant blocks a creature, Clay Servant deals 2 damage to that creature.",
+  "power": "0",
+  "toughness": "6",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/clay-servant.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "4",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Earth Knight",
+  "mana_cost": "{2}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Knight"
+  ],
+  "oracle_text": "First strike\nIf damage would be dealt to a Legend you control, you may have that damage dealt to Earth Knight instead.",
+  "power": "2",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/earth-knight.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "5",
+  "rarity": "common"
+ },
+ {
+  "name": "Human World",
+  "mana_cost": "{1}{W}",
+  "type": "World Enchantment",
+  "oracle_text": "If a creature would be put into the graveyard from play, exile it instead and its controller gains 1 life.\nWhen Human World leaves play, each player puts two Skeleton tokens into play. Treat these tokens as 1/1 black creatures.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/human-world.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "6",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Skeleton",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "power": "1",
+    "toughness": "1",
+    "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/token-skeleton.jpg?v=1"
+   }
+  ]
+ },
+ {
+  "name": "Judgement",
+  "mana_cost": "{2}{W}",
+  "type": "Instant",
+  "oracle_text": "Choose up to two target attacking or blocking creatures. Judgement deals 4 damage to each Skeleton or Demon chosen this way and 2 damage to each other creature chosen this way.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/judgement.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "7",
+  "rarity": "common"
+ },
+ {
+  "name": "Master Knight",
+  "mana_cost": "{3}{W}",
+  "type": "Creature",
+  "subtypes": [
+   "Knight"
+  ],
+  "oracle_text": "When Master Knight is put into the graveyard from play, you may search your library for a Knight card, reveal that card to all players, and put it into your hand. If you do, reshuffle your library afterwards.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/master-knight.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "8",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Sealed Sword Stone",
+  "mana_cost": "{2}{W}",
+  "type": "Enchantment",
+  "oracle_text": "When Sealed Sword Stone comes into play, exile target artifact or enchantment until Sealed Sword Stone leaves play.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/sealed-sword-stone.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "9",
+  "rarity": "common"
+ },
+ {
+  "name": "Storming Ray",
+  "mana_cost": "{2}{W}{W}",
+  "type": "Instant",
+  "oracle_text": "Storming Ray deals 2 damage to each attacking creature. You may also destroy target enchantment.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/storming-ray.jpg?v=1",
+  "colors": [
+   "W"
+  ],
+  "set": "dbg",
+  "collector_number": "10",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Apocrypha",
+  "mana_cost": "{2}{U}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "{2}, {T}: Choose target instant, interrupt, or sorcery card in any graveyard. You may play that card this turn as though it were in your hand, using mana of any color to pay its cost. If that card would be put into a graveyard this turn, exile it instead.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/apocrypha.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "11",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dark Spirits",
+  "mana_cost": "{3}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Spirit"
+  ],
+  "oracle_text": "Flying\n{1}, {T}: Choose one: target creature gets -2/-0 until end of turn; or tap target land; or target player loses 1 life.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/dark-spirits.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "12",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Frozen Hornet",
+  "mana_cost": "{2}{U}",
+  "type": "Instant",
+  "oracle_text": "Tap up to four target creatures. If you choose only one, it does not untap during its controller's next untap phase.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/frozen-hornet.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "13",
+  "rarity": "common"
+ },
+ {
+  "name": "Gorthaur",
+  "mana_cost": "{2}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "As long as you control no other creatures, Gorthaur cannot be blocked or be the target of spells or abilities your opponents control.\n{1}{U}, {T}: Tap target artifact. It does not untap during its controller's next untap phase.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/gorthaur.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "14",
+  "rarity": "rare"
+ },
+ {
+  "name": "Illusion World",
+  "mana_cost": "{3}{U}",
+  "type": "World Enchantment",
+  "oracle_text": "Whenever a creature becomes the target of a spell or ability, return that creature to its owner's hand.\nWhen Illusion World leaves play, choose target creature. Put a token into play and treat it as an exact copy of that creature.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/illusion-world.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "15",
+  "rarity": "rare"
+ },
+ {
+  "name": "Kabasaur",
+  "mana_cost": "{3}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Beast"
+  ],
+  "oracle_text": "Kabasaur comes into play tapped.\nIf Kabasaur attacked during your last turn, it does not untap during your untap phase.",
+  "power": "5",
+  "toughness": "5",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/kabasaur.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "16",
+  "rarity": "common"
+ },
+ {
+  "name": "Magi Magus",
+  "mana_cost": "{2}{U}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "{1}{U}: Magi Magus phases out. (It phases in during your next untap phase.)\nWhenever Magi Magus phases in, tap target creature an opponent controls. That creature does not untap during its controller's next untap phase.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/magi-magus.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "17",
+  "rarity": "rare"
+ },
+ {
+  "name": "Maristella",
+  "mana_cost": "{2}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Spirit"
+  ],
+  "oracle_text": "Flying\nWhenever Maristella damages a player, creatures that player controls do not untap during his or her next untap phase.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/maristella.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "18",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Panak",
+  "mana_cost": "{3}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon",
+   "Wizard"
+  ],
+  "oracle_text": "You may play Panak any time you could play an instant.\nWhen Panak comes into play, your opponents cannot play instants, interrupts, or sorceries until end of turn.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/panak.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "19",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Sealed Magic",
+  "mana_cost": "{1}{U}{U}",
+  "type": "Instant",
+  "subtypes": [
+   "Interrupt"
+  ],
+  "oracle_text": "Counter target instant, interrupt, or sorcery spell. That spell's caster cannot play instants, interrupts, or sorceries for the rest of the turn.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/sealed-magic.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "20",
+  "rarity": "common"
+ },
+ {
+  "name": "Water Knight",
+  "mana_cost": "{2}{U}",
+  "type": "Creature",
+  "subtypes": [
+   "Knight"
+  ],
+  "oracle_text": "You may play Water Knight any time you could play an instant.\nWhen Water Knight comes into play, target creature deals no combat damage this turn.\n{1}{U}: Return Water Knight to owner's hand.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/water-knight.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "21",
+  "rarity": "common"
+ },
+ {
+  "name": "Water World",
+  "mana_cost": "{2}{U}",
+  "type": "World Enchantment",
+  "oracle_text": "Unless its controller pays {1}, a creature without flying cannot attack.\nWhen Water World leaves play, return up to two target creatures to their owners' hands.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/water-world.jpg?v=1",
+  "colors": [
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "22",
+  "rarity": "rare"
+ },
+ {
+  "name": "Balron",
+  "mana_cost": "{4}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon",
+   "Knight"
+  ],
+  "oracle_text": "If Balron would be destroyed, instead remove all damage from it, and it permanently loses this ability, becomes a 4/3 creature, and gains first strike.",
+  "power": "6",
+  "toughness": "6",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/balron.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "23",
+  "rarity": "rare"
+ },
+ {
+  "name": "Casket",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Undead"
+  ],
+  "oracle_text": "Phasing (This phases in or out before you untap during each of your untap phases. While it's phased out, it's treated as though it doesn't exist.)\nCasket cannot attack.\nDuring each opponent's upkeep, that player loses 2 life and you gain 2 life.",
+  "power": "0",
+  "toughness": "5",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/casket.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "24",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Death World",
+  "mana_cost": "{4}{B}",
+  "type": "World Enchantment",
+  "oracle_text": "During each player's upkeep, that player chooses one: sacrifice a creature, or lose 2 life.\nWhen Death World leaves play, put target creature card from any graveyard into play under your control.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/death-world.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "25",
+  "rarity": "rare"
+ },
+ {
+  "name": "Demon Bat",
+  "mana_cost": "{2}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "Flying\n{B}, {T}: Target creature without flying gets -1/-1 until end of turn.",
+  "power": "1",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/demon-bat.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "26",
+  "rarity": "common"
+ },
+ {
+  "name": "Dybbuk",
+  "mana_cost": "{2}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon",
+   "Rogue"
+  ],
+  "oracle_text": "When Dybbuk comes into play, exile another target creature until Dybbuk leaves play.\n{1}{B}: Return Dybbuk to owner's hand.\nWhen Dybbuk is put into the graveyard from play, target opponent draws a card.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/dybbuk.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "27",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Fall of Eclipse",
+  "mana_cost": "{2}{B}",
+  "type": "Sorcery",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "Target basic land permanently becomes Wastes. That land's controller loses 2 life.\nDraw a card.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/fall-of-eclipse.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "28",
+  "rarity": "common"
+ },
+ {
+  "name": "Hallow Mage",
+  "mana_cost": "{3}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "Flying\nAll instants, interrupts, and sorceries cost an additional {2} to play.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/hallow-mage.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "29",
+  "rarity": "rare"
+ },
+ {
+  "name": "One Night of Ruin",
+  "mana_cost": "{3}{B}{B}",
+  "type": "Sorcery",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "Bury all creatures. Then a basic land each player controls other than Wastes permanently becomes Wastes. (Each player chooses his or her own.)",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/one-night-of-ruin.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "30",
+  "rarity": "rare"
+ },
+ {
+  "name": "Parasite",
+  "mana_cost": "{3}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Plant"
+  ],
+  "oracle_text": "Whenever a creature is put into your graveyard from play, you may pay {B}. If you do, put Parasite from your hand into play.",
+  "power": "4",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/parasite.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "31",
+  "rarity": "common"
+ },
+ {
+  "name": "Quartet Slayer",
+  "mana_cost": "{2}{B}",
+  "type": "Instant",
+  "oracle_text": "Target tapped creature gets -4/-4 until end of turn.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/quartet-slayer.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "32",
+  "rarity": "common"
+ },
+ {
+  "name": "Queen Eyes",
+  "mana_cost": "{1}{B}",
+  "type": "Instant",
+  "oracle_text": "Up to two target creatures each get -1/-1 until end of turn. Each player who controls one of those creatures loses 2 life during his or her next upkeep.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/queen-eyes.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "33",
+  "rarity": "common"
+ },
+ {
+  "name": "Suicidal Possession",
+  "mana_cost": "{B}{B}",
+  "type": "Instant",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "As an additional cost to play Suicidal Possession, choose a basic land you control other than Wastes. That land permanently becomes Wastes.\nBury target creature.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/suicidal-possession.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "34",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Willowess",
+  "mana_cost": "{2}{B}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "Willowess cannot attack.\n{1}{B}, {T}: Target player chooses and discards a card. If that card is not a land, add {B}{B} to your mana pool. Use this ability only when you could play a sorcery.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/willowess.jpg?v=1",
+  "colors": [
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "35",
+  "rarity": "rare"
+ },
+ {
+  "name": "Abraxus",
+  "mana_cost": "{3}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Beast"
+  ],
+  "oracle_text": "Abraxus cannot attack.\nAs long as you control three or more mountains, Abraxus cannot be destroyed.\nDuring your upkeep, sacrifice a mountain. If you do, Abraxus deals 3 damage to target creature.",
+  "power": "4",
+  "toughness": "6",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/abraxus.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "36",
+  "rarity": "rare"
+ },
+ {
+  "name": "Berzerker",
+  "mana_cost": "{2}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Golem"
+  ],
+  "oracle_text": "Can attack the turn it comes into play.\nBerzerker attacks each turn if able.\nWhen Berzerker is put into the graveyard from play, it deals 1 damage to each creature without flying.",
+  "power": "4",
+  "toughness": "1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/berzerker.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "37",
+  "rarity": "common"
+ },
+ {
+  "name": "Caved-In Passage",
+  "mana_cost": "{1}{R}",
+  "type": "Sorcery",
+  "oracle_text": "Up to two target creatures without flying cannot block this turn.\nDraw a card.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/caved-in-passage.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "38",
+  "rarity": "common"
+ },
+ {
+  "name": "Cerberus",
+  "mana_cost": "{3}{R}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Beast"
+  ],
+  "oracle_text": "Whenever Cerberus attacks, it deals 1 damage to each of up to three target creatures. Those creatures cannot block this turn.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cerberus.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "39",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Duhrin",
+  "mana_cost": "{2}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Dwarf"
+  ],
+  "oracle_text": "When Duhrin comes into play, choose target creature. As long as you control Duhrin, that creature loses all abilities and cannot attack or block.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/duhrin.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "40",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dwarfling",
+  "mana_cost": "{1}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Dwarf"
+  ],
+  "oracle_text": "Dwarfling cannot attack.\nWhen Dwarfling comes into play, look at the top four cards of your library. You may put a land or artifact card from among them into your hand. Put the rest on the bottom of your library in any order.",
+  "power": "1",
+  "toughness": "1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/dwarfling.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "41",
+  "rarity": "common"
+ },
+ {
+  "name": "Explosive",
+  "mana_cost": "{2}{R}",
+  "type": "Instant",
+  "subtypes": [
+   "Pyromancy"
+  ],
+  "oracle_text": "Explosive deals 3 damage to target creature and 1 damage to each other creature controlled by the same player.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/explosive.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "42",
+  "rarity": "common"
+ },
+ {
+  "name": "Fire Jinn",
+  "mana_cost": "{1}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Jinn"
+  ],
+  "oracle_text": "If a red source would deal damage to Fire Jinn, instead put that many +1/+1 counters on Fire Jinn.\n{R}, {T}: Fire Jinn deals 1 damage to target creature.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/fire-jinn.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "43",
+  "rarity": "common"
+ },
+ {
+  "name": "Fire World",
+  "mana_cost": "{2}{R}",
+  "type": "World Enchantment",
+  "oracle_text": "At the end of each player's turn, if that player did not attack with a creature that turn, Fire World deals 2 damage to him or her.\nWhen Fire World leaves play, it deals 3 damage to target creature.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/fire-world.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "44",
+  "rarity": "rare"
+ },
+ {
+  "name": "Iron Crusher",
+  "mana_cost": "{4}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Golem"
+  ],
+  "oracle_text": "{1}{R}: Iron Crusher deals 2 damage to target creature or player and permanently gets -2/-0. Use this ability only if Iron Crusher's power is 2 or greater.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/iron-crusher.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "45",
+  "rarity": "common"
+ },
+ {
+  "name": "Jinn Lord",
+  "mana_cost": "{3}{R}{R}",
+  "type": "Creature",
+  "subtypes": [
+   "Jinn"
+  ],
+  "oracle_text": "When Jinn Lord comes into play, put two Armored Jinn tokens into play. Treat these tokens as 1/1 red creatures that count as Jinn.\n{R}, Sacrifice a Jinn: Jinn Lord deals 2 damage to target creature or player.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/jinn-lord.jpg?v=1",
+  "colors": [
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "46",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Armored Jinn",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "oracle_text": "Counts as a Jinn",
+    "power": "1",
+    "toughness": "1",
+    "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/token-armored-jinn.jpg?v=1"
+   }
+  ]
+ },
+ {
+  "name": "Acid Slime",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Slime"
+  ],
+  "oracle_text": "Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.",
+  "power": "2",
+  "toughness": "1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/acid-slime.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "47",
+  "rarity": "common"
+ },
+ {
+  "name": "Beast World",
+  "mana_cost": "{3}{G}",
+  "type": "World Enchantment",
+  "oracle_text": "Whenever a creature attacks, it gets +1/+1 until end of turn for each other attacking creature that shares a creature type with it.\nWhen Beast World leaves play, look at the top five cards of your library. You may put a creature card from among them into your hand. Put the rest on the bottom of your library in any order.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/beast-world.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "48",
+  "rarity": "rare"
+ },
+ {
+  "name": "Corrosive Elements",
+  "mana_cost": "{2}{G}",
+  "type": "Instant",
+  "oracle_text": "Bury target artifact or enchantment. Put a Worn counter on each other artifact controlled by the same player.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/corrosive-elements.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "49",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Crying Root",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Plant"
+  ],
+  "oracle_text": "Crying Root cannot attack.\nWhenever Crying Root is dealt combat damage, tap all other creatures. Those creatures do not untap during their controllers' next untap phase.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/crying-root.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "50",
+  "rarity": "common"
+ },
+ {
+  "name": "Cursed Demon",
+  "mana_cost": "{2}{G}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon",
+   "Beast"
+  ],
+  "oracle_text": "Whenever Cursed Demon damages a player, target basic land that player controls permanently becomes Wastes.\nWhen Cursed Demon is put into the graveyard from play, target Wastes permanently becomes a basic land type of your choice.",
+  "power": "4",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cursed-demon.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "51",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Dual Poison",
+  "mana_cost": "{2}{G}",
+  "type": "Sorcery",
+  "oracle_text": "Choose up to two target creatures. Dual Poison deals 1 damage to each of them now, and 2 damage to each of them during its controller's next upkeep.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/dual-poison.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "52",
+  "rarity": "common"
+ },
+ {
+  "name": "Earth World",
+  "mana_cost": "{2}{G}",
+  "type": "World Enchantment",
+  "oracle_text": "Whenever a creature with power 4 or greater attacks, Earth World deals 1 damage to each other creature without flying.\nWhen Earth World leaves play, bury target artifact.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/earth-world.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "53",
+  "rarity": "rare"
+ },
+ {
+  "name": "Fat Mole",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Beast"
+  ],
+  "oracle_text": "During your upkeep, look at the top card of your library. You may put that card on the bottom of your library.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/fat-mole.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "54",
+  "rarity": "common"
+ },
+ {
+  "name": "Hobble Worm",
+  "mana_cost": "{2}{G}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Worm"
+  ],
+  "oracle_text": "All creatures lose flying.\nCreatures with power greater than Hobble Worm's power cannot attack.",
+  "power": "3",
+  "toughness": "5",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/hobble-worm.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "55",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lizard Servant",
+  "mana_cost": "{1}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Lizard"
+  ],
+  "oracle_text": "At the end of your turn, if you did not attack with a creature that turn, you may sacrifice Lizard Servant. If you do, search your library for an artifact card with total casting cost no greater than 3 and put it into play. Reshuffle your library afterwards.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/lizard-servant.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "56",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Night Howler",
+  "mana_cost": "{2}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Beast"
+  ],
+  "oracle_text": "Night Howler gets +1/+1 as long as you control another Beast.\nWhenever Night Howler damages a player, that player loses 2 life during his or her next upkeep.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/night-howler.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "57",
+  "rarity": "common"
+ },
+ {
+  "name": "Tree Ogre",
+  "mana_cost": "{3}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Treefolk"
+  ],
+  "oracle_text": "Whenever a creature comes into play under an opponent's control, Tree Ogre deals 1 damage to that creature.",
+  "power": "3",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/tree-ogre.jpg?v=1",
+  "colors": [
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "58",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Akryal",
+  "mana_cost": "{1}{G}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Guardian"
+  ],
+  "oracle_text": "{T}: Target Wastes permanently becomes a basic land type of your choice.\n{2}, {T}: Gain 3 life.",
+  "power": "1",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/akryal.jpg?v=1",
+  "colors": [
+   "U",
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "59",
+  "rarity": "rare"
+ },
+ {
+  "name": "Apollos",
+  "mana_cost": "{2}{G}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon",
+   "Knight"
+  ],
+  "oracle_text": "Attacking does not cause Apollos to tap.\n{T}: Apollos deals 1 damage to each creature.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/apollos.jpg?v=1",
+  "colors": [
+   "W",
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "60",
+  "rarity": "rare"
+ },
+ {
+  "name": "Auriel, Sealed",
+  "mana_cost": "{G}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Doll"
+  ],
+  "oracle_text": "Auriel, Sealed cannot attack.\n{2}, Sacrifice Auriel, Sealed: Distribute a number of +1/+1 counters equal to the toughness of Auriel, Sealed among any number of target creatures you control.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/auriel-sealed.jpg?v=1",
+  "colors": [
+   "U",
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "61",
+  "rarity": "rare"
+ },
+ {
+  "name": "Auriel, Unsealed",
+  "mana_cost": "{3}{B}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "{T}: Auriel, Unsealed deals 2 damage to target creature or player.\nWhenever Auriel, Unsealed destroys a creature this way, put a +1/+1 counter on target creature you control.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/auriel-unsealed.jpg?v=1",
+  "colors": [
+   "B",
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "62",
+  "rarity": "rare"
+ },
+ {
+  "name": "Ebony Knight",
+  "mana_cost": "{2}{R}{W}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon",
+   "Knight"
+  ],
+  "oracle_text": "Can attack the turn it comes into play.\nWhenever Ebony Knight attacks, choose target creature defending player controls. Untap that creature. It blocks Ebony Knight if able, and no other creature can block Ebony Knight this turn.",
+  "power": "4",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/ebony-knight.jpg?v=1",
+  "colors": [
+   "W",
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "63",
+  "rarity": "rare"
+ },
+ {
+  "name": "King Edward",
+  "mana_cost": "{2}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Skeleton",
+   "King"
+  ],
+  "oracle_text": "When King Edward comes into play, put a Pulsating Heart token into play. Treat this token as a 0/2 black creature that cannot block.\nAs long as you control Pulsating Heart, King Edward cannot be destroyed.",
+  "power": "4",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/king-edward.jpg?v=1",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "64",
+  "rarity": "rare",
+  "related_cards": [
+   {
+    "name": "Pulsating Heart",
+    "mana_cost": "",
+    "type": "Token Creature",
+    "oracle_text": "Pulsating Heart cannot block.\nKing Edward cannot be destroyed as long as you control Pulsating Heart.",
+    "power": "0",
+    "toughness": "2",
+    "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/token-pulsating-heart.jpg?v=1"
+   }
+  ]
+ },
+ {
+  "name": "Lord Disguise",
+  "mana_cost": "{2}{U}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "During your upkeep, you may choose target creature. If you do, Lord Disguise becomes an exact copy of that creature, except that it keeps this ability.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/lord-disguise.jpg?v=1",
+  "colors": [
+   "U",
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "65",
+  "rarity": "rare"
+ },
+ {
+  "name": "Lord Fester",
+  "mana_cost": "{1}{U}{R}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "{T}: Flip a coin; target opponent calls heads or tails while the coin is in the air. If the flip ends up in your favor, Lord Fester deals 3 damage to target creature or player. Otherwise, Lord Fester deals 3 damage to you.",
+  "power": "2",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/lord-fester.jpg?v=1",
+  "colors": [
+   "U",
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "66",
+  "rarity": "rare"
+ },
+ {
+  "name": "Master Death",
+  "mana_cost": "{2}{B}{G}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "Destroy any creature damaged by Master Death.\nAt the end of each player's turn, if that player did not attack with a creature that turn, put a +1/+1 counter on Master Death.",
+  "power": "3",
+  "toughness": "3",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/master-death.jpg?v=1",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "67",
+  "rarity": "rare"
+ },
+ {
+  "name": "Monk of Zepter",
+  "mana_cost": "{3}{W}{B}",
+  "type": "Creature",
+  "subtypes": [
+   "Ancient",
+   "Cleric"
+  ],
+  "oracle_text": "When Monk of Zepter comes into play, a basic land you control other than Wastes permanently becomes Wastes. If a land does so, search your library for an Ancient card and a creature card, reveal them to all players, and put them into your hand. Reshuffle your library afterwards.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/monk-of-zepter.jpg?v=1",
+  "colors": [
+   "W",
+   "B"
+  ],
+  "set": "dbg",
+  "collector_number": "68",
+  "rarity": "rare"
+ },
+ {
+  "name": "Nyet",
+  "mana_cost": "{2}{W}{U}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "{2}, {T}: Each player draws a card. Then look at target opponent's hand and choose a card from it. That player puts that card on the bottom of his or her library.",
+  "power": "1",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/nyet.jpg?v=1",
+  "colors": [
+   "W",
+   "U"
+  ],
+  "set": "dbg",
+  "collector_number": "69",
+  "rarity": "rare"
+ },
+ {
+  "name": "Oxelus",
+  "mana_cost": "{1}{R}{G}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon",
+   "Serpent"
+  ],
+  "oracle_text": "Oxelus cannot be blocked except by two or more creatures.\nIf Oxelus attacks and is not blocked, you may have it deal 3 damage to target creature. If you do, Oxelus deals no combat damage this turn.",
+  "power": "3",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/oxelus.jpg?v=1",
+  "colors": [
+   "R",
+   "G"
+  ],
+  "set": "dbg",
+  "collector_number": "70",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Ruus Hardy",
+  "mana_cost": "{R}{W}{B}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Human"
+  ],
+  "oracle_text": "Whenever a creature damaged by Ruus Hardy this turn is put into the graveyard, put a +1/+1 counter on Ruus Hardy.\n{T}: Remove a Worn counter from target artifact.",
+  "power": "2",
+  "toughness": "2",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/ruus-hardy.jpg?v=1",
+  "colors": [
+   "W",
+   "B",
+   "R"
+  ],
+  "set": "dbg",
+  "collector_number": "71",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Belial",
+  "mana_cost": "{6}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Demon"
+  ],
+  "oracle_text": "When Belial comes into play, a basic land each player controls other than Wastes permanently becomes Wastes. (Each player chooses his or her own.)\nBelial gets +1/+0 for each Wastes in play.\nWhenever Belial is damaged, you may search your library for a Demon card. Reveal that card to all players and put it into your hand. Reshuffle your library afterwards.",
+  "power": "2",
+  "toughness": "6",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/belial.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "72",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Caustic Ring",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{1}, {T}: Put a Worn counter on target artifact. If there are three or more Worn counters on it, bury it. Put a Worn counter on Caustic Ring. Use this ability only if there are fewer than three Worn counters on Caustic Ring.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/caustic-ring.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "73",
+  "rarity": "common"
+ },
+ {
+  "name": "Cune",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{2}, {T}: Draw a card. Target opponent gains control of Cune.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cune.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "74",
+  "rarity": "common"
+ },
+ {
+  "name": "Cune Shop",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "When Cune Shop comes into play, you may search your library for a card named Cune and put it into your hand. If you do, reshuffle your library afterwards.\n{2}, {T}, Sacrifice an artifact: Draw a card. If that artifact was a Cune, draw two cards instead.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cune-shop.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "75",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Divine Symbol",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{2}, {T}, Sacrifice Divine Symbol: Destroy target enchantment, or remove any number of counters from target artifact.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/divine-symbol.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "76",
+  "rarity": "common"
+ },
+ {
+  "name": "Dorado's Ashes",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{T}, Sacrifice Dorado's Ashes: Remove all Worn counters from artifacts you control. Draw a card.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/dorados-ashes.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "77",
+  "rarity": "common"
+ },
+ {
+  "name": "Fiery Bastard Sword",
+  "mana_cost": "{4}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Target creature gets +2/+0 until end of turn. Fiery Bastard Sword deals 2 damage to another target creature or player. Put a Worn counter on Fiery Bastard Sword. Use this ability only if there are fewer than three Worn counters on Fiery Bastard Sword.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/fiery-bastard-sword.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "78",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Gorgoral",
+  "mana_cost": "{4}",
+  "type": "Creature",
+  "subtypes": [
+   "Demon"
+  ],
+  "oracle_text": "Gorgoral cannot attack.\nDuring your upkeep, if no creature has attacked you since your last upkeep, draw a card.",
+  "power": "0",
+  "toughness": "4",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/gorgoral.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "79",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Lingering Shadow of Evil",
+  "mana_cost": "{5}",
+  "type": "Legendary Creature",
+  "subtypes": [
+   "Ancient",
+   "Evil"
+  ],
+  "oracle_text": "Lingering Shadow of Evil has power and toughness each equal to the number of Wastes in play.\nDuring your upkeep, sacrifice another permanent or bury Lingering Shadow of Evil.\n{T}: Target basic land permanently becomes Wastes.",
+  "power": "*",
+  "toughness": "*",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/lingering-shadow-of-evil.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "80",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Mystic Great Helm",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Target creature cannot be the target of spells or abilities this turn. Put a Worn counter on Mystic Great Helm. Use this ability only if there are fewer than three Worn counters on Mystic Great Helm.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/mystic-great-helm.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "81",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Pitcher of Nadya",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{2}, {T}: Target Wastes permanently becomes a basic land type of your choice.\n{T}, Sacrifice Pitcher of Nadya: Draw a card.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/pitcher-of-nadya.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "82",
+  "rarity": "common"
+ },
+ {
+  "name": "Quilted Armor",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Prevent the next 2 damage that would be dealt to target creature this turn. Put a Worn counter on Quilted Armor. Use this ability only if there are fewer than two Worn counters on Quilted Armor.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/quilted-armor.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "83",
+  "rarity": "common"
+ },
+ {
+  "name": "Ring Demon",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "When a creature attacks you, or when Ring Demon becomes the target of a spell or ability, Ring Demon permanently becomes a 4/4 artifact creature that counts as a Demon.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/ring-demon.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "84",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Sacred Feather",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{T}, Sacrifice Sacred Feather: Return target creature you control to its owner's hand. That creature card costs up to {2} less to play this turn.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/sacred-feather.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "85",
+  "rarity": "common"
+ },
+ {
+  "name": "Shadow Tiger",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Target creature gets +4/+0 until end of turn. Put a Worn counter on Shadow Tiger. Use this ability only if there are fewer than three Worn counters on Shadow Tiger.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/shadow-tiger.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "86",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Shadow Wolf",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Target creature gets +2/+0 and cannot be blocked this turn. Put a Worn counter on Shadow Wolf. Use this ability only if there are fewer than three Worn counters on Shadow Wolf.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/shadow-wolf.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "87",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Silent Sword",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "{T}: Target creature gets +3/+0 until end of turn. Whenever it deals damage this turn, you gain that much life. You cannot play spells this turn. Put a Worn counter on Silent Sword. Use this ability only if there are fewer than three Worn counters on Silent Sword.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/silent-sword.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "88",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Smithy Shop",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "oracle_text": "{T}, Pay 2 life: Remove a Worn counter from target artifact.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/smithy-shop.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "89",
+  "rarity": "common"
+ },
+ {
+  "name": "Soul Pod",
+  "mana_cost": "{1}",
+  "type": "Artifact",
+  "oracle_text": "{T}, Sacrifice Soul Pod: Pay any amount of mana. For every two mana you pay, put a +1/+1 counter on a creature of your choice.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/soul-pod.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "90",
+  "rarity": "common"
+ },
+ {
+  "name": "Spirit Book",
+  "mana_cost": "{5}",
+  "type": "Artifact",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "{T}: Add two mana of any one color to your mana pool. Use this mana only to play instants, interrupts, and sorceries.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/spirit-book.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "91",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "The One-Eyed Crown",
+  "mana_cost": "{5}",
+  "type": "Legendary Artifact",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "The One-Eyed Crown comes into play tapped.\n{3}, {T}, Two basic lands you control other than Wastes permanently become Wastes: Search your library for a card other than a land and put that card into your hand. Reshuffle your library afterwards.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/the-one-eyed-crown.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "92",
+  "rarity": "mythic"
+ },
+ {
+  "name": "The Void",
+  "mana_cost": "{5}",
+  "type": "World Enchantment",
+  "oracle_text": "If a card would be put into a graveyard, exile it instead.\nWhenever a Wastes is tapped for mana, it produces one additional colorless mana.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/the-void.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "93",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Void Headstone",
+  "mana_cost": "{2}",
+  "type": "Artifact",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "{3}, {T}, Sacrifice Void Headstone: Search your library for an Enchant World card and put it into play. Reshuffle your library afterwards.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/void-headstone.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "94",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Warrior Bow",
+  "mana_cost": "{3}",
+  "type": "Artifact",
+  "oracle_text": "{1}, {T}: Warrior Bow deals 1 damage to target creature. If that creature has flying, Warrior Bow deals 3 damage to it instead. Put a Worn counter on Warrior Bow. Use this ability only if there are fewer than three Worn counters on Warrior Bow.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/warrior-bow.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "95",
+  "rarity": "common"
+ },
+ {
+  "name": "Gate of the Dead",
+  "mana_cost": "",
+  "type": "Land",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}, Sacrifice Gate of the Dead: Search your library for an Enchant World card, reveal that card to all players, and put it into your hand. Reshuffle your library afterwards.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/gate-of-the-dead.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "96",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "Impure Pool",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{T}, Put a Worn counter on an artifact you control: Add one mana of any color to your mana pool. If there are three or more Worn counters on that artifact, bury it.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/impure-pool.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "97",
+  "rarity": "common"
+ },
+ {
+  "name": "King Edward's Realm",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{T}: Add {W} or {B} to your mana pool. Use this mana only to play Skeletons and Knights or their abilities.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/king-edwards-realm.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "98",
+  "rarity": "uncommon"
+ },
+ {
+  "name": "The Shadow Tower",
+  "mana_cost": "",
+  "type": "Legendary Land",
+  "subtypes": [
+   "Ancient"
+  ],
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{5}, {T}: Exile target nonland permanent with total casting cost no greater than the number of Wastes you control.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/the-shadow-tower.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "99",
+  "rarity": "mythic"
+ },
+ {
+  "name": "Worship Domain",
+  "mana_cost": "",
+  "type": "Land",
+  "oracle_text": "{T}: Add one colorless mana to your mana pool.\n{3}, {T}: Target Legend you control phases out. (It phases in during your next untap phase.)",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/worship-domain.jpg?v=1",
+  "colors": [],
+  "set": "dbg",
+  "collector_number": "100",
+  "rarity": "uncommon"
+ }
+]
+[Common]
+1 Armored Warrior
+1 Buried Townsfolk
+1 Earth Knight
+1 Judgement
+1 Sealed Sword Stone
+1 Frozen Hornet
+1 Kabasaur
+1 Sealed Magic
+1 Water Knight
+1 Demon Bat
+1 Fall of Eclipse
+1 Parasite
+1 Quartet Slayer
+1 Queen Eyes
+1 Berzerker
+1 Caved-In Passage
+1 Dwarfling
+1 Explosive
+1 Fire Jinn
+1 Iron Crusher
+1 Acid Slime
+1 Crying Root
+1 Dual Poison
+1 Fat Mole
+1 Night Howler
+1 Caustic Ring
+1 Cune
+1 Divine Symbol
+1 Dorado's Ashes
+1 Pitcher of Nadya
+1 Quilted Armor
+1 Sacred Feather
+1 Smithy Shop
+1 Soul Pod
+1 Warrior Bow
+1 Impure Pool
+[Uncommon]
+1 Amon
+1 Clay Servant
+1 Master Knight
+1 Storming Ray
+1 Apocrypha
+1 Dark Spirits
+1 Maristella
+1 Panak
+1 Casket
+1 Dybbuk
+1 Suicidal Possession
+1 Cerberus
+1 Duhrin
+1 Corrosive Elements
+1 Cursed Demon
+1 Hobble Worm
+1 Lizard Servant
+1 Tree Ogre
+1 Oxelus
+1 Cune Shop
+1 Fiery Bastard Sword
+1 Gorgoral
+1 Mystic Great Helm
+1 Ring Demon
+1 Shadow Tiger
+1 Shadow Wolf
+1 Silent Sword
+1 Spirit Book
+1 Void Headstone
+1 Gate of the Dead
+1 King Edward's Realm
+1 Worship Domain
+[Rare]
+1 Human World
+1 Gorthaur
+1 Illusion World
+1 Magi Magus
+1 Water World
+1 Balron
+1 Death World
+1 Hallow Mage
+1 One Night of Ruin
+1 Willowess
+1 Abraxus
+1 Fire World
+1 Jinn Lord
+1 Beast World
+1 Earth World
+1 Akryal
+1 Apollos
+1 Auriel, Sealed
+1 Auriel, Unsealed
+1 Ebony Knight
+1 King Edward
+1 Lord Disguise
+1 Lord Fester
+1 Master Death
+1 Monk of Zepter
+1 Nyet
+[Mythic]
+1 Ruus Hardy
+1 Belial
+1 Lingering Shadow of Evil
+1 The One-Eyed Crown
+1 The Void
+1 The Shadow Tower
