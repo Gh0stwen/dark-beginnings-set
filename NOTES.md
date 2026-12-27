@@ -25,3 +25,5 @@
 
 ## Next
 Descent Into Dark (DID): King's Field IV and Shadow Tower Abyss.
+
+- After running `source/export.py`, run `python3 source/fixtypes.py cockatrice/05.DarkBeginnings.xml`, so Cockatrice can search by type.
