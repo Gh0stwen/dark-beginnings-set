@@ -2,6 +2,8 @@ import re,json,xml.etree.ElementTree as E,collections as C
 c=E.parse('/mnt/user-data/outputs/05.DarkBeginnings.xml').findall('.//card')
 def types(t):
     "the picture keeps the 1995 type line; Draftmancer needs modern words to sort by"
+    if ' — ' in t: b,u=t.split(' — ',1); return b,u.split()
+    if t=='World Enchantment': return t,[]
     w=t.split(); leg='Legendary ' if w[-1]=='Legend' or 'Legendary' in w else ''
     if t=='Enchant World': return 'World Enchantment',[]
     if w[0]=='Enchant': return 'Enchantment',['Aura']

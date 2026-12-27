@@ -129,6 +129,9 @@
     "name": "Skeleton",
     "mana_cost": "",
     "type": "Token Creature",
+    "subtypes": [
+     "Skeleton"
+    ],
     "power": "1",
     "toughness": "1",
     "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/token-skeleton.jpg?v=1"
@@ -802,6 +805,9 @@
     "name": "Armored Jinn",
     "mana_cost": "",
     "type": "Token Creature",
+    "subtypes": [
+     "Jinn"
+    ],
     "oracle_text": "Counts as a Jinn",
     "power": "1",
     "toughness": "1",
