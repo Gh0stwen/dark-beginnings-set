@@ -13,7 +13,7 @@ C='''C=[
 ('A','Shadow Tiger','3','Artifact','uncommon','{T}: Target creature gets +4/+0 until end of turn. Put a Worn counter on Shadow Tiger. Use this ability only if there are fewer than three Worn counters on Shadow Tiger.',''),
 ('A','Smithy Shop','2','Artifact','common','{T}, Pay 2 life: Remove a Worn counter from target artifact.',''),
 ('A',"Dorado's Ashes",'1','Artifact','common','{T}, Sacrifice Dorado\\'s Ashes: Remove all Worn counters from artifacts you control. Draw a card.',''),
-('G','Acid Slime','1G','Summon Slime','common','Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.','2/1'),
+('G','Acid Slime','1G','Summon Ooze','common','Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.','2/1'),
 ('B','Fall of Eclipse','2B','Ancient Sorcery','common','Target basic land permanently becomes Wastes. That land\\'s controller loses 2 life.\\nDraw a card.',''),
 ('B','Suicidal Possession','BB','Ancient Instant','uncommon','As an additional cost to play Suicidal Possession, choose a basic land you control other than Wastes. That land permanently becomes Wastes.\\nBury target creature.',''),
 ('M','King Edward','2WB','Summon Skeleton King Legend','rare','When King Edward comes into play, put a Pulsating Heart token into play. Treat this token as a 0/2 black creature that cannot block.\\nAs long as you control Pulsating Heart, King Edward cannot be destroyed.','4/4'),

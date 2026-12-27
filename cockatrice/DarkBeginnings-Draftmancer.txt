@@ -422,12 +422,12 @@
   "mana_cost": "{2}{B}",
   "type": "Creature",
   "subtypes": [
-   "Undead"
+   "Zombie"
   ],
   "oracle_text": "Phasing (This phases in or out before you untap during each of your untap phases. While it's phased out, it's treated as though it doesn't exist.)\nCasket cannot attack.\nDuring each opponent's upkeep, that player loses 2 life and you gain 2 life.",
   "power": "0",
   "toughness": "5",
-  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/casket.jpg?v=1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/casket.jpg?v=2",
   "colors": [
    "B"
   ],
@@ -669,12 +669,13 @@
   "mana_cost": "{3}{R}{R}",
   "type": "Creature",
   "subtypes": [
+   "Hound",
    "Beast"
   ],
   "oracle_text": "Whenever Cerberus attacks, it deals 1 damage to each of up to three target creatures. Those creatures cannot block this turn.",
   "power": "4",
   "toughness": "4",
-  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cerberus.jpg?v=1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/cerberus.jpg?v=2",
   "colors": [
    "R"
   ],
@@ -820,12 +821,12 @@
   "mana_cost": "{1}{G}",
   "type": "Creature",
   "subtypes": [
-   "Slime"
+   "Ooze"
   ],
   "oracle_text": "Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.",
   "power": "2",
   "toughness": "1",
-  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/acid-slime.jpg?v=1",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/acid-slime.jpg?v=2",
   "colors": [
    "G"
   ],

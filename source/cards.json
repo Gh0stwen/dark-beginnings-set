@@ -98,7 +98,7 @@
  {
   "name": "Acid Slime",
   "cost": "1G",
-  "type": "Summon Slime",
+  "type": "Summon Ooze",
   "rarity": "common",
   "text": "Whenever Acid Slime blocks or becomes blocked, put a Worn counter on target artifact an opponent controls. If there are three or more Worn counters on that artifact, bury it.",
   "pt": "2/1"
@@ -338,7 +338,7 @@
  {
   "name": "Casket",
   "cost": "2B",
-  "type": "Summon Undead",
+  "type": "Summon Zombie",
   "rarity": "uncommon",
   "text": "Phasing (This phases in or out before you untap during each of your untap phases. While it's phased out, it's treated as though it doesn't exist.)\nCasket cannot attack.\nDuring each opponent's upkeep, that player loses 2 life and you gain 2 life.",
   "pt": "0/5"
@@ -362,7 +362,7 @@
  {
   "name": "Cerberus",
   "cost": "3RR",
-  "type": "Summon Beast",
+  "type": "Summon Hound Beast",
   "rarity": "uncommon",
   "text": "Whenever Cerberus attacks, it deals 1 damage to each of up to three target creatures. Those creatures cannot block this turn.",
   "pt": "4/4"
