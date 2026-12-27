@@ -660,7 +660,7 @@
   "cost": "2W",
   "type": "Enchantment",
   "rarity": "common",
-  "text": "When Sealed Sword Stone comes into play, exile target artifact or enchantment until Sealed Sword Stone leaves play.",
+  "text": "When Sealed Sword Stone comes into play, exile another target artifact or enchantment until Sealed Sword Stone leaves play.",
   "pt": ""
  },
  {

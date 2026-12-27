@@ -170,8 +170,8 @@
   "name": "Sealed Sword Stone",
   "mana_cost": "{2}{W}",
   "type": "Enchantment",
-  "oracle_text": "When Sealed Sword Stone comes into play, exile target artifact or enchantment until Sealed Sword Stone leaves play.",
-  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/sealed-sword-stone.jpg?v=1",
+  "oracle_text": "When Sealed Sword Stone comes into play, exile another target artifact or enchantment until Sealed Sword Stone leaves play.",
+  "image": "https://raw.githubusercontent.com/Gh0stwen/dark-beginnings-set/main/cards/sealed-sword-stone.jpg?v=2",
   "colors": [
    "W"
   ],
